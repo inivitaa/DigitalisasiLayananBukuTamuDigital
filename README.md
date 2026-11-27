@@ -23,7 +23,7 @@
 ## 🚀 Cara Menjalankan Proyek (Lokal)
 1. Clone repositori ini:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/inivitaa/Dalista_Laravel.git
    ```
 2. Masuk ke direktori proyek dan install dependensi:
    ```bash
